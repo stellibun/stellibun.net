@@ -477,7 +477,6 @@ line {
     display: inline-block;
     width: 48px;
     height: 24px;
-    border-radius:100px;
 }
 
 .slider{
@@ -487,8 +486,7 @@ line {
     margin: 2px;
     width: 20px;
     height: 20px;
-    border-radius:100%;
-    transition: .5s;
+    transition: .1s;
 }
 
 .setting p{
