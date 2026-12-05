@@ -338,7 +338,7 @@ a:hover{
     margin-right:auto;
     width:auto;
     display:block;
-    border-radius:10px; 
+    border-radius:0px; 
     text-align:center;
     transition:none;
     text-decoration: none;
