@@ -17,7 +17,7 @@
     --mutedText:#857374;
 
     --navButton:#b68e94;
-    --navButtonText:#2b0f0f9b;
+    --navButtonText:#2b0f0fc2;
     
     --navButtonHoverText:#3c1111;
 
@@ -32,13 +32,13 @@
     
     --textShadow:var(--content);
     
-    --bH:#ffcdd1;
-    --bH1:#ba6b8c;
-    --bH2:#ba6b8c55;
+    --bH3:#ffcdd1;
+    --bH4:#ba6b8c;
+    --bH5:#ba6b8c55;
 
-    --bH3:#ffe4e6;
-    --bH4:#cc899f;
-    --bH5:#c77a9a55;
+    --bH:#ffe4e6;
+    --bH1:#cc899f;
+    --bH2:#c77a9a55;
 
     --bOn:#7dff8a;
     --bOff:#ff5d86;
