@@ -9,40 +9,36 @@
 }
 
 :root{
-    --title:#42434f;
-    --content:#2d2d35;
+    --title:linear-gradient(90deg,#b68e94,#a47280);
+    --content:#ceb3b8;
 
-    --titleText:#fffff3;
-    --text:#fffff3;
-    --mutedText:#7a7f88;
+    --titleText:#201010;
+    --text:#3a2e2e;
+    --mutedText:#857374;
 
-    --navButton:#ffeab3;
-    --navButtonText:#1a183c9b;
+    --navButton:#b68e94;
+    --navButtonText:#2b0f0f9b;
     
-    --navButtonHover:#dc724e;
-    --navButtonHoverText:#79484c;
+    --navButtonHoverText:#3c1111;
 
-    --navButtonOdd:#ffecd2;
-    --navButtonOddHover:#f0ab6a;
+    --navButtonOdd:#9b6975;
 
     --bg:url("/assets/images/bg.png");
 
-    --link:var(--navButton);
-    --linkHover:var(--text);
+    --link:#ab4e42;
+    --linkHover:#762930;
 
-    --borderRad:25px;
+    --borderRad:0px;
     
     --textShadow:var(--content);
     
-    --b1:#ffc085;
-    --b2:#ff9875;
-    --b3:#ff6e86;
-    --b4:#ff5fd2;
-    --b5:#a653ff;
-    --b6:#528eff;
     --bH:#ffcdd1;
     --bH1:#ba6b8c;
     --bH2:#ba6b8c55;
+
+    --bH3:#ffe4e6;
+    --bH4:#cc899f;
+    --bH5:#c77a9a55;
 
     --bOn:#7dff8a;
     --bOff:#ff5d86;
@@ -59,10 +55,11 @@ body{
     background-size: 48px;
     background-attachment:fixed;
     image-rendering:pixelated;
-    font-family:"Fredoka";
+    font-family:"RetroByte";
     font-size:16;
     margin:0;
     padding-bottom: 25px;
+    cursor:url("/assets/images/cursor.png");
 }
 
 header{
@@ -100,7 +97,10 @@ header a, header a img{
     font-weight:bold;
     padding: 10px;
     padding-left: 25px;
-    text-shadow: 2px 2px var(--textShadow);
+    outline-style:inset;
+    outline-width: 5px;
+    outline-offset: -4px;
+    /*text-shadow: 2px 2px var(--textShadow);*/
     letter-spacing: 2px;
     border-top-left-radius:var(--borderRad);
     border-top-right-radius:var(--borderRad);
@@ -112,6 +112,10 @@ header a, header a img{
     padding:15px 20px 20px 20px;
     border-bottom-left-radius:var(--borderRad);
     border-bottom-right-radius:var(--borderRad);
+    outline-style:inset;
+    outline-width: 5px;
+    outline-offset: -4px;
+    margin-top:-3px;
 }
 
 p{
@@ -140,6 +144,7 @@ small{
 a{
     color:var(--link);
     text-decoration:dashed underline;
+    cursor:url("/assets/images/cursorHover.png");
 }
 
 a:hover{
@@ -169,7 +174,6 @@ a:hover{
     margin-right:auto;
     width:auto;
     display:block;
-    border-radius:10px; 
     text-align:center;
     transition:none;
     text-decoration: none;
@@ -178,45 +182,22 @@ a:hover{
     outline-offset:-5px;
     outline-width:2px;
     outline-color:transparent;
-    transition:color 0.25s ease, background-color 0.25s ease, outline-color 0.25s ease;
 }
 
-/*#navigation > .navButton:nth-of-type(even){
+#navigation > .navButton:nth-of-type(even){
     background:var(--navButtonOdd);
-}
-
-#navigation > .navButton:nth-of-type(even):hover{
-    background:var(--navButtonOddHover);
-}*/
-
-.navButton:nth-child(1){
-    background:var(--b1);
-}
-
-.navButton:nth-child(2){
-    background:var(--b2);
-}
-
-.navButton:nth-child(3){
-    background:var(--b3);
-}
-
-.navButton:nth-child(4){
-    background:var(--b4);
-}
-
-.navButton:nth-child(5){
-    background:var(--b5);
-}
-
-.navButton:nth-child(6){
-    background:var(--b6);
 }
 
 .navButton:hover{
     color:var(--navButtonHoverText);
     outline-color:var(--bH2);
     background:var(--bH);
+}
+
+#navigation > .navButton:nth-of-type(even):hover{
+    color:var(--navButtonHoverText);
+    outline-color:var(--bH5);
+    background:var(--bH3);
 }
 
 #statuscafe-username {
