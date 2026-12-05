@@ -11,6 +11,7 @@
 :root{
     --title:linear-gradient(90deg,#b68e94,#a47280);
     --content:#ceb3b8;
+    --subContent:#bb98a3;
 
     --titleText:#201010;
     --text:#3a2e2e;
@@ -276,13 +277,10 @@ a:hover{
     outline-color:var(--mutedText);
     outline-offset:-5px;
     outline-width:2px;
-    background: var(--title);
     background-position: center;
     padding: 20px;
-    border-radius: 18px;
     background-size: 102%;
     border-style: solid;
-    border-color: var(--title);
     border-width: 8px;
 }
 
@@ -290,6 +288,7 @@ a:hover{
     padding: 0;
     background: transparent;
     font-size: 30;
+    outline: none;
 }
 
 .gameInfo{
@@ -321,7 +320,6 @@ a:hover{
 .gameIcon{
     display: inline;
     width: 150px;
-    border-radius: 18px;
     image-rendering: auto;
     margin-bottom: 15px;
     outline-style: dashed;
