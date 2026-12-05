@@ -11,7 +11,7 @@
 :root{
     --title:linear-gradient(90deg,#b68e94,#a47280);
     --content:#ceb3b8;
-    --subContent:#bb98a3;
+    --subContent:#2b2328;
 
     --titleText:#201010;
     --text:#3a2e2e;
@@ -43,6 +43,8 @@
 
     --bOn:#7dff8a;
     --bOff:#ff5d86;
+    
+    --gameText:white;
 }
 
 /* false = light | true = dark | else = idfk */
@@ -274,6 +276,7 @@ a:hover{
 
 .gameTile{
     outline-style:dashed;
+    color:var(--gameText);
     outline-color:var(--mutedText);
     outline-offset:-5px;
     outline-width:2px;
@@ -282,6 +285,7 @@ a:hover{
     background-size: 102%;
     border-style: solid;
     border-width: 8px;
+    border-color:var(--titleText);
 }
 
 .gameTile .title {
@@ -289,6 +293,7 @@ a:hover{
     background: transparent;
     font-size: 30;
     outline: none;
+    color:var(--gameText);
 }
 
 .gameInfo{
