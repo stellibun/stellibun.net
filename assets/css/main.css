@@ -56,10 +56,10 @@ body{
     background-attachment:fixed;
     image-rendering:pixelated;
     font-family:"RetroByte";
-    font-size:16;
+    font-size:18;
     margin:0;
     padding-bottom: 25px;
-    cursor:url("/assets/images/cursor.png");
+    cursor:url("/assets/images/cursor.cur"),auto;
 }
 
 header{
@@ -93,7 +93,7 @@ header a, header a img{
 .title{
     background:var(--title);
     color:var(--titleText);
-    font-size:25;
+    font-size:28;
     font-weight:bold;
     padding: 10px;
     padding-left: 25px;
@@ -144,7 +144,7 @@ small{
 a{
     color:var(--link);
     text-decoration:dashed underline;
-    cursor:url("/assets/images/cursorHover.png");
+    cursor:url("/assets/images/cursorHover.cur"),auto;
 }
 
 a:hover{
